@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "text": "1lorem ipsum dolor sit ammet",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "text": "alahu akbar 2",
+    "completed": "true"
+  },
+  {
+    "id": 3,
+    "text": "3lorem ipsum dolor sit ammet",
+    "completed": false
+  },
+  {
+    "text": "alahu akbar 3",
+    "completed": "true",
+    "id": 4
+  },
+  {
+    "text": "alahu akbar 3",
+    "completed": "true",
+    "id": 5
+  }
+]
